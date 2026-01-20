@@ -1,0 +1,5 @@
+{
+  "name": "MycoMuseum: Genomic Mycelial Navigator",
+  "description": "An interactive 3D fungal phylogeny explorer using DNA sequence diversification logic and real-time model-viewer hotspot mapping.",
+  "requestFramePermissions": []
+}
